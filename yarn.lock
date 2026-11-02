@@ -1962,10 +1962,10 @@ electron-vite@^5.0.0:
     magic-string "^0.30.19"
     picocolors "^1.1.1"
 
-electron@44.9.3:
-  version "44.9.3"
-  resolved "https://registry.yarnpkg.com/electron/-/electron-44.9.3.tgz#dd36517429bc000bbb98116e21422cb947d33b85"
-  integrity sha512-Cv9/yMnZxNWsMlIe8T4v//NKHdUvbeyoTJoXE3BIcRxus2meeFaO9h/P3zB5d4cBXum51IgAYrT2QjpIDWKpJA==
+electron@44.10.0:
+  version "44.10.0"
+  resolved "https://registry.yarnpkg.com/electron/-/electron-44.10.0.tgz#8420ff1ff1a2170690a718662e3cf30fd41dea30"
+  integrity sha512-ss4pCfrQKV4TWkuVYtWB4HmeysPZgB96cSYNKYZv1UVCRP4vQMGNW5oopFbvx6Bbfce1XtP5pm5RDuKehp0svQ==
   dependencies:
     "@electron-internal/extract-zip" "^1.0.1"
     "@electron/get" "^5.0.0"
